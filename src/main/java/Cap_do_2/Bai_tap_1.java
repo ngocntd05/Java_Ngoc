@@ -1,4 +1,4 @@
-package cap_do_2;
+package Cap_do_2;
 
 import java.util.Scanner;
 

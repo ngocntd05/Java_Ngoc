@@ -1,4 +1,4 @@
-package cap_do_3;
+package Cap_do_3;
 
 import java.util.HashMap;
 

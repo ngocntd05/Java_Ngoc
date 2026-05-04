@@ -1,4 +1,4 @@
-package cap_do_2;
+package Cap_do_2;
 
 public class Bai_tap_3 {
     public static void main(String[] args) {
